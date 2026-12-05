@@ -45,7 +45,6 @@ across 9 panels.
 | `DevScope_2026.pbix` | Power BI dashboard — all queries, measures and visuals |
 | `DevScope_2026-PBIX.png` | Screenshot of the Power BI version |
 | `DevScope_2026_Excel.png` | Infographic built in Excel |
-| `DevScope_2026_LinkedIn.md` | Text of the LinkedIn post |
 
 ---
 
