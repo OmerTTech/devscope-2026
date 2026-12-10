@@ -8,7 +8,7 @@ across 9 panels.
 
 | Excel version | Power BI version |
 |:---:|:---:|
-| ![Excel infographic](DevScope_2026_Excel.png) | ![Power BI dashboard](DevScope_2026-PBIX.png) |
+| ![Excel infographic](DevScope_2026_Excel.png) | ![Power BI dashboard](DevScope_2026_AZ/DevScope_2026_AZ.png) |
 | 9 percentage-based panels | The same data as a Power BI dashboard |
 
 ---
