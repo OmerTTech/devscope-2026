@@ -1,8 +1,8 @@
 <a name="top"></a>
 
 <p align="center">
-  <a href="#english"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-1f6feb?style=for-the-badge" alt="Go to the English section"></a>
-  <a href="#azerbaijani"><img src="https://img.shields.io/badge/%F0%9F%87%A6%F0%9F%87%BF_Az%C9%99rbaycanca-2ea44f?style=for-the-badge" alt="Azərbaycan dili bölməsinə keç"></a>
+  <a href="#english"><img src="https://img.shields.io/badge/EN-English-1f6feb?style=for-the-badge" alt="Go to the English section"></a>
+  <a href="#azerbaijani"><img src="https://img.shields.io/badge/AZ-Az%C9%99rbaycanca-2ea44f?style=for-the-badge" alt="Azərbaycan dili bölməsinə keç"></a>
 </p>
 
 <h1 align="center">DevScope 2026 — “Developer in the Age of AI”<br><sub>Süni intellekt dövründə developer</sub></h1>
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  🇬🇧 <a href="#english"><b>English</b></a> &nbsp;·&nbsp; 🇦🇿 <a href="#azerbaijani"><b>Azərbaycanca</b></a>
+  <a href="#english"><b>EN — English</b></a> &nbsp;·&nbsp; <a href="#azerbaijani"><b>AZ — Azərbaycanca</b></a>
 </p>
 
 ---
@@ -31,8 +31,8 @@
 
 | Language / Dil | Excel infographic / Excel infoqrafikası | Power BI dashboard |
 |:--:|:--:|:--:|
-| 🇬🇧 English | <a href="DevScope_2026_EN/DevScope_2026_Excel_EN.png"><img src="DevScope_2026_EN/DevScope_2026_Excel_EN.png" width="360" alt="Excel infographic — English"></a> | <a href="DevScope_2026_EN/DevScope_2026_EN.png"><img src="DevScope_2026_EN/DevScope_2026_EN.png" width="360" alt="Power BI dashboard — English"></a> |
-| 🇦🇿 Azərbaycanca | <a href="DevScope_2026_AZ/DevScope_2026_Excel_AZ.png"><img src="DevScope_2026_AZ/DevScope_2026_Excel_AZ.png" width="360" alt="Excel infoqrafikası — Azərbaycan dili"></a> | <a href="DevScope_2026_AZ/DevScope_2026_AZ.png"><img src="DevScope_2026_AZ/DevScope_2026_AZ.png" width="360" alt="Power BI dashboard — Azərbaycan dili"></a> |
+| EN — English | <a href="DevScope_2026_EN/DevScope_2026_Excel_EN.png"><img src="DevScope_2026_EN/DevScope_2026_Excel_EN.png" width="360" alt="Excel infographic — English"></a> | <a href="DevScope_2026_EN/DevScope_2026_EN.png"><img src="DevScope_2026_EN/DevScope_2026_EN.png" width="360" alt="Power BI dashboard — English"></a> |
+| AZ — Azərbaycanca | <a href="DevScope_2026_AZ/DevScope_2026_Excel_AZ.png"><img src="DevScope_2026_AZ/DevScope_2026_Excel_AZ.png" width="360" alt="Excel infoqrafikası — Azərbaycan dili"></a> | <a href="DevScope_2026_AZ/DevScope_2026_AZ.png"><img src="DevScope_2026_AZ/DevScope_2026_AZ.png" width="360" alt="Power BI dashboard — Azərbaycan dili"></a> |
 
 > Click any image to open the full-resolution version. · Şəklin üzərinə klikləyərək tam ölçülü versiyanı aça bilərsiniz.
 
@@ -40,7 +40,7 @@
 
 <a name="english"></a>
 
-# 🇬🇧 English version
+# EN — English version
 
 A data analytics project that visualises how AI is reshaping the developer
 profession, based on the **Stack Overflow Developer Survey 2026**. The project
@@ -167,14 +167,14 @@ print(round(100 * sum(r["ai_user"] == "1" for r in rows) / len(rows), 1))  # 91.
 Instructor: Ramin Kazimov.
 
 <p align="right">
-  🇦🇿 <a href="#azerbaijani">Azərbaycanca ↓</a> &nbsp;·&nbsp; <a href="#top">⬆ Back to top</a>
+  <a href="#azerbaijani">AZ — Azərbaycanca ↓</a> &nbsp;·&nbsp; <a href="#top">⬆ Back to top</a>
 </p>
 
 ---
 
 <a name="azerbaijani"></a>
 
-# 🇦🇿 Azərbaycan dili
+# AZ — Azərbaycan dili
 
 **Stack Overflow Developer Survey 2026** məlumatına əsaslanan və süni intellektin
 developer peşəsini necə dəyişdiyini vizuallaşdıran məlumat analitikası
@@ -302,5 +302,5 @@ print(round(100 * sum(r["ai_user"] == "1" for r in rows) / len(rows), 1))  # 91.
 Müəllim: Ramin Kazimov.
 
 <p align="right">
-  🇬🇧 <a href="#english">English ↑</a> &nbsp;·&nbsp; <a href="#top">⬆ Yuxarı</a>
+  <a href="#english">EN — English ↑</a> &nbsp;·&nbsp; <a href="#top">⬆ Yuxarı</a>
 </p>
